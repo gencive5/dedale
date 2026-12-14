@@ -6,6 +6,23 @@
   font-style: normal;
 }
 
+@font-face {
+  font-family: 'speculo';
+  src: url('./assets/font/speculo.woff2') format('woff2');
+  font-display: swap;
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'yoxall';
+  src: url('./assets/font/Yoxall.woff2') format('woff2');
+  font-display: swap;
+  font-weight: normal;
+  font-style: normal;
+}
+
+
 
 html, body {
   overflow-x: hidden;
@@ -81,5 +98,9 @@ a { color: inherit; text-decoration: none; }
   width: 90%;
   text-align: left;
 }
+}
+
+.txt-highlight {
+  font-family: 'speculo', sans-serif;
 }
 

@@ -19,9 +19,9 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Navigate to="/agenda" replace />} />
+        <Route path="/agenda" element={<Agenda />} />
         <Route path="/about" element={<About />} />
         <Route path="/rejoindre" element={<Rejoindre />} />   
-        <Route path="/agenda" element={<Agenda />} />
         <Route path="/galerie" element={<Galerie />} /> 
       </Routes>
 

@@ -27,10 +27,11 @@ html, body {
 }
 
 body {
-  background: #E4DFD9;
+  background: #d9e3e4;
   padding: 0;
   margin: 0;
   font-family: 'speculum', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1rem;
   overscroll-behavior: none;
   width: 100%;
   height: 100%;
@@ -96,5 +97,7 @@ a { color: inherit; text-decoration: none; }
 
 .txt-highlight {
   font-family: 'speculo', sans-serif;
+  letter-spacing: 0.3rem;
+  /* font-size: 1.1rem; */
 }
 

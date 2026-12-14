@@ -1,26 +1,20 @@
 @font-face {
   font-family: 'speculum';
-  src: url('./assets/font/speculum.woff2') format('woff2');
+  src: url('./speculum.woff2') format('woff2');
   font-display: swap;
   font-weight: normal;
   font-style: normal;
 }
+
 
 @font-face {
   font-family: 'speculo';
-  src: url('./assets/font/speculo.woff2') format('woff2');
+  src: url('./speculo.woff2') format('woff2');
   font-display: swap;
   font-weight: normal;
   font-style: normal;
 }
 
-@font-face {
-  font-family: 'yoxall';
-  src: url('./assets/font/Yoxall.woff2') format('woff2');
-  font-display: swap;
-  font-weight: normal;
-  font-style: normal;
-}
 
 
 

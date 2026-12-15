@@ -163,6 +163,7 @@ a { color: inherit; text-decoration: none; }
   align-items: center;  
   justify-content: center;
   text-align: center;
+  color: #E2EBEC;
 }
 
 
@@ -216,7 +217,7 @@ a { color: inherit; text-decoration: none; }
 
 .agenda-grid {
   display: grid;
-  grid-template-columns:  1fr 1fr;
+  grid-template-columns:  20% 80%;
   align-items: center;
   position: relative;
   width: 100%;
@@ -225,7 +226,7 @@ a { color: inherit; text-decoration: none; }
 .numbers {
   position: relative;
   display: flex;
-  align-items: center;  
+  align-items: flex-start;  
 }
 
 .agenda-text{

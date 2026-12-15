@@ -14,13 +14,13 @@ function Buttons() {
 
   return (
     <div>
-        <Link to={agenda.path} className="menu-link" data-label={agenda.label}>{agenda.label}</Link>
-
-        <Link to={rejoindre.path} className="menu-link" data-label={rejoindre.label}>{rejoindre.label}</Link>
-
-        <Link to={about.path} className="menu-link" data-label={about.label}>{about.label}</Link>
-
-        <Link to={galerie.path} className="menu-link" data-label={galerie.label}>{galerie.label}</Link>
+      <div className="buttons-wrapper">
+        <div className="button"><Link to={agenda.path} className="menu-link" data-label={agenda.label}>{agenda.label}</Link></div>
+        <div className="button"><Link to={rejoindre.path} className="menu-link" data-label={rejoindre.label}>{rejoindre.label}</Link></div>
+        <div className="button"><Link to={about.path} className="menu-link" data-label={about.label}>{about.label}</Link></div>
+        <div className="button"><Link to={galerie.path} className="menu-link" data-label={galerie.label}>{galerie.label}</Link></div>
+      </div>
+              
     </div>
   );
 }

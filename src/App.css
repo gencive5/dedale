@@ -212,3 +212,24 @@ a { color: inherit; text-decoration: none; }
 }
 
 
+/* AGENDA */
+
+.agenda-grid {
+  display: grid;
+  grid-template-columns:  1fr 1fr;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.numbers {
+  position: relative;
+  display: flex;
+  align-items: center;  
+}
+
+.agenda-text{
+  position: relative;
+  display: flex;
+  align-items: center;  
+}

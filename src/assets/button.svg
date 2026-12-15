@@ -3,7 +3,7 @@
   <defs>
     <style>
       .cls-1 {
-        fill: #519c7e;
+        fill: currentColor;
       }
     </style>
   </defs>

@@ -1,7 +1,7 @@
 import { Routes, Route, Navigate } from 'react-router-dom';
 import './App.css';
 import Title from './components/Title.jsx';
-import About from './components/About.jsx';
+import Infos from './components/Infos.jsx';
 import Rejoindre from './components/Rejoindre.jsx';
 import Agenda from './components/Agenda.jsx';
 import Galerie from './components/Galerie.jsx';
@@ -20,7 +20,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Navigate to="/agenda" replace />} />
         <Route path="/agenda" element={<Agenda />} />
-        <Route path="/about" element={<About />} />
+        <Route path="/infos" element={<Infos />} />
         <Route path="/rejoindre" element={<Rejoindre />} />   
         <Route path="/galerie" element={<Galerie />} /> 
       </Routes>

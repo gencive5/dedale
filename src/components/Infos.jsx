@@ -1,9 +1,9 @@
 
-function About () {
+function Infos () {
   return (
 
     <div>
-    <p className= "about-text">
+    <p className= "infos-text">
 Dedale est une association loi 1901 creee en 2023, dans le but de diffuser et de promouvoir les musiques experimentales sur Bordeaux a travers l'organisation de concerts. Avec plus de 40 soirees organisees et un festival, dedale cherche a briser les murs qui separent les differentes esthetiques et a developper la curiosite de l'oreille. Voici un panel des styles que nous diffusons: 
 <span className="txt-highlight"> noise, drone, ambient, glitch, electronique experimentale, indus, free impro, free jazz, rock experimental, avant-folk, post-trad</span>.
 Des 
@@ -17,4 +17,4 @@ Des
   );
 }
 
-export default About;
+export default Infos;

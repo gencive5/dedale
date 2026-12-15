@@ -3,7 +3,7 @@ function Agenda () {
   return (
 
     <div>
-    <p className= "about-text">
+    <p className= "infos-text">
 45
     </p>
 

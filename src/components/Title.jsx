@@ -17,9 +17,9 @@ const [isHovered, setIsHovered] = useState(false);
       <svg>
     <defs>
     <filter id="outline2">
- <feFlood floodColor="#3d94dc" floodOpacity="0.9" result="RED" />
-      <feFlood floodColor="#ff1178" floodOpacity="0.6" result="GREEN" />
-      <feFlood floodColor="#62ff00" floodOpacity="0.6" result="BLUE" />
+ <feFlood floodColor="#D93A2A" floodOpacity="0.9" result="RED" />
+      <feFlood floodColor="#DA9BB6" floodOpacity="0.6" result="GREEN" />
+      <feFlood floodColor="#519c7e" floodOpacity="0.6" result="BLUE" />
       <feComposite operator="in" in="RED" in2="SourceAlpha" result="RED_TEXT"/>
       <feComposite operator="in" in="GREEN" in2="SourceAlpha" result="GREEN_TEXT"/>
       <feComposite operator="in" in="BLUE" in2="SourceAlpha" result="BLUE_TEXT"/>

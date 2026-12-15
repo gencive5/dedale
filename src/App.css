@@ -109,8 +109,7 @@ a { color: inherit; text-decoration: none; }
 
 /* BUTTONS */
 
-
-.buttons-wrapper {
+.desktop-wrapper {
   display: grid;
   grid-template-columns:  1fr 1fr 1fr 1fr;
   align-items: center;
@@ -120,7 +119,7 @@ a { color: inherit; text-decoration: none; }
   bottom: 4rem;
 }
 
-.button-wrapper {
+.dutton-wrapper {
   position: relative;
   display: flex;
   align-items: center;
@@ -169,24 +168,47 @@ a { color: inherit; text-decoration: none; }
 
 /* MOBILE buttons */
 
-.wrapper {
+.mobile-wrapper {
   position: fixed;
-  width: 100%;
+  left: 0;
+  right: 0;
   bottom: 4rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: 0; 
+  row-gap: 2rem;
+  width: 100vw;
 }
 
 .mutton-wrapper {
   position: relative;
   display: flex;
-  align-items: center;
-  justify-items: flex-end;
-  width: 100%;
+  align-items: center;  
+}
+
+
+.mobile-wrapper .button {
+  width: 100%;    
+  height: auto;
+  padding: 0;
 }
 
 
 .flip {  
   transform: scaleX(-1);
+  margin-left: 2rem;
 }
+
+.flop {
+  margin-right: 2rem;
+}
+
+.menu-link.right {
+  margin-left: 2rem;
+}
+
+.menu-link.left {
+  margin-right: 2rem;
+}
+
+

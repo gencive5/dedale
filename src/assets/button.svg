@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 351.61 68.54">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #519c7e;
+      }
+    </style>
+  </defs>
+  <g id="buttons">
+    <path class="cls-1" d="M335.61,68.54H16L0,52.54V16L16,0h319.61c6.25,6.25,9.75,9.75,16,16v36.54c-6.25,6.25-9.75,9.75-16,16Z"/>
+  </g>
+</svg>

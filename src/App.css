@@ -42,6 +42,8 @@ a { color: inherit; text-decoration: none; }
 
 
 
+/* TITLE */
+
 
 .title-container {
   position: fixed;
@@ -78,6 +80,8 @@ a { color: inherit; text-decoration: none; }
 }
 
 
+/* ABOUT */
+
 .about-text{
   width: 60%;
   top: 50%;
@@ -103,6 +107,9 @@ a { color: inherit; text-decoration: none; }
 }
 
 
+/* BUTTONS */
+
+
 .buttons-wrapper {
   display: grid;
   grid-template-columns:  1fr 1fr 1fr 1fr;
@@ -113,7 +120,30 @@ a { color: inherit; text-decoration: none; }
   bottom: 5rem;
 }
 
-/* .button{
+.button-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-items: center;
   width: 100%;
-} */
- 
+}
+
+.button {
+  position: relative;
+  inset: 0;                 
+  width: 100%;
+  height: 100%;
+  z-index: 1;                
+  pointer-events: none;  
+  padding: 2rem;
+}
+
+.menu-link {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  display: flex;
+  align-items: center;  
+  justify-content: center;
+  text-align: center;
+}

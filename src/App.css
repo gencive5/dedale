@@ -165,3 +165,16 @@ a { color: inherit; text-decoration: none; }
   justify-content: center;
   text-align: center;
 }
+
+
+/* MOBILE buttons */
+
+.wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-rows: 200px;
+}
+
+.flip {  
+  transform: scaleX(-1);
+}

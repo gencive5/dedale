@@ -3,8 +3,8 @@ function Agenda () {
   return (
 
     <div className="agenda-grid">
-    <p className= "numbers">41</p>
-    <p className= "agenda-text">13.11.2026 Athenee libertaire<br/>We use cookies <span className="txt-highlight">(electronic, glitch)</span>, Minos Putreri <span className="txt-highlight">(post IDM)</span></p>
+    <p className= "numbers red">41</p>
+    <p className= "agenda-text red">13.11.2026 Athenee libertaire<br/>We use cookies <span className="txt-highlight">(electronic, glitch)</span>, Minos Putreri <span className="txt-highlight">(post IDM)</span></p>
     <p className= "numbers">40</p>
     <p className= "agenda-text">25.09.2026 novo local<br/>Erica Mara <span className="txt-highlight">(electronica)</span>, Pontevia & Capazza <span className="txt-highlight">(free impro)</span>, Le trou noir <span className="txt-highlight">(free rock)</span></p>
     <p className= "numbers">39</p>

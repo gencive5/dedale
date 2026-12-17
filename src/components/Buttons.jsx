@@ -27,10 +27,10 @@ const isMobile = useIsMobile()
       </div> 
       : 
       <div className="desktop-wrapper">
-        <div className="dutton-wrapper"><BevelButton className="button bagenda"/><Link to={agenda.path} className="menu-link" data-label={agenda.label}>{agenda.label}</Link></div>
-        <div className="dutton-wrapper"><BevelButton className="button bejoindre"/><Link to={rejoindre.path} className="menu-link" data-label={rejoindre.label}>{rejoindre.label}</Link></div>
-        <div className="dutton-wrapper"><BevelButton className="button binfos"/><Link to={infos.path} className="menu-link" data-label={infos.label}>{infos.label}</Link></div>
-        <div className="dutton-wrapper"><BevelButton className="button balerie"/><Link to={galerie.path} className="menu-link" data-label={galerie.label}>{galerie.label}</Link></div>
+        <Link to={agenda.path} className="menu-link" data-label={agenda.label}><BevelButton className="button bagenda"/><span className="menu-label">{agenda.label}</span></Link>
+        <Link to={rejoindre.path} className="menu-link" data-label={rejoindre.label}><BevelButton className="button bejoindre"/><span className="menu-label">{rejoindre.label}</span></Link>
+        <Link to={infos.path} className="menu-link" data-label={infos.label}><BevelButton className="button binfos"/><span className="menu-label">{infos.label}</span></Link>
+        <Link to={galerie.path} className="menu-link" data-label={galerie.label}><BevelButton className="button balerie"/><span className="menu-label">{galerie.label}</span></Link>
       </div>
       }        
     </div>

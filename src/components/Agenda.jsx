@@ -37,7 +37,7 @@ const [isHovered, setIsHovered] = useState(false);
 </svg>
 
 
-<div>
+<div className="agenda">
     <div className="agenda-row">
       <p className="numbers red">41</p>
       <p className="agenda-text red">13.11.2026 Athenee libertaire<br/>We use cookies <span className="txt-highlight">(electronic, glitch)</span>, Minos Putreri <span className="txt-highlight">(post IDM)</span></p>

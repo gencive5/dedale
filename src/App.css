@@ -229,8 +229,8 @@ a { color: inherit; text-decoration: none; }
   align-items: flex-start;  
 }
 
-.agenda-text{
+/* .agenda-text{
   position: relative;
   display: flex;
   align-items: center;  
-}
+} */

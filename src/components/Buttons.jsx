@@ -20,10 +20,10 @@ const isMobile = useIsMobile()
     <div>
       {isMobile ? 
       <div className="mobile-wrapper">
-        <div className="mutton-wrapper"><HalfBevelButton className="button binfos flop"/><Link to={infos.path} className="menu-link left" data-label={infos.label}>{infos.label}</Link></div>
-        <div className="mutton-wrapper"><HalfBevelButton className="button bagenda flip"/><Link to={agenda.path} className="menu-link right" data-label={agenda.label}>{agenda.label}</Link></div>
-        <div className="mutton-wrapper"><HalfBevelButton className="button bejoindre flop"/><Link to={rejoindre.path} className="menu-link left" data-label={rejoindre.label}>{rejoindre.label}</Link></div>
-        <div className="mutton-wrapper"><HalfBevelButton className="button balerie flip"/><Link to={galerie.path} className="menu-link right" data-label={galerie.label}>{galerie.label}</Link></div>
+        <Link to={infos.path} className="menu-link left" data-label={infos.label}><HalfBevelButton className="button binfos flop"/><span className="menu-label">{infos.label}</span></Link>
+        <Link to={agenda.path} className="menu-link right" data-label={agenda.label}><HalfBevelButton className="button bagenda flip"/><span className="menu-label">{agenda.label}</span></Link>
+        <Link to={rejoindre.path} className="menu-link left" data-label={rejoindre.label}><HalfBevelButton className="button bejoindre flop"/><span className="menu-label">{rejoindre.label}</span></Link>
+        <Link to={galerie.path} className="menu-link right" data-label={galerie.label}><HalfBevelButton className="button balerie flip"/><span className="menu-label">{galerie.label}</span></Link>
       </div> 
       : 
       <div className="desktop-wrapper">

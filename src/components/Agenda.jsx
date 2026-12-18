@@ -1,43 +1,32 @@
-import { useState } from 'react';
+function Agenda() {
 
-const Agenda = () => {
-const [isHovered, setIsHovered] = useState(false);
 
-  const handleMouseEnter = () => {
-    setIsHovered(true);
-  };
+return (
 
-  const handleMouseLeave = () => {
-    setIsHovered(false);
-  };
-
-  return (
-
-    <div>
-      <svg>
+<div>
+  <svg>
     <defs>
-    <filter id="outline2">
- <feFlood floodColor="#D93A2A" floodOpacity="0.9" result="RED" />
-      <feFlood floodColor="#DA9BB6" floodOpacity="0.6" result="GREEN" />
-      <feFlood floodColor="#519c7e" floodOpacity="0.6" result="BLUE" />
-      <feComposite operator="in" in="RED" in2="SourceAlpha" result="RED_TEXT"/>
-      <feComposite operator="in" in="GREEN" in2="SourceAlpha" result="GREEN_TEXT"/>
-      <feComposite operator="in" in="BLUE" in2="SourceAlpha" result="BLUE_TEXT"/>
-      <feOffset in="RED_TEXT" dx="-15" dy="0" result="RED_TEXT_OFF"/>
-      <feOffset in="GREEN_TEXT" dx="15" dy="0"  result="GREEN_TEXT_OFF"/>
-      <feOffset in="BLUE_TEXT" dx="0" dy="0"  result="BLUE_TEXT_OFF"/>
-      <feMerge>
-              <feMergeNode in="RED_TEXT_OFF" />
-              <feMergeNode in="GREEN_TEXT_OFF"/>
-              <feMergeNode in="BLUE_TEXT_OFF"/>
-      </feMerge>
-</filter>
-
+      <filter id="outline2">
+        <feFlood floodColor="#D93A2A" floodOpacity="0.9" result="RED" />
+        <feFlood floodColor="#DA9BB6" floodOpacity="0.6" result="GREEN" />
+        <feFlood floodColor="#519c7e" floodOpacity="0.6" result="BLUE" />
+        <feComposite operator="in" in="RED" in2="SourceAlpha" result="RED_TEXT"/>
+        <feComposite operator="in" in="GREEN" in2="SourceAlpha" result="GREEN_TEXT"/>
+        <feComposite operator="in" in="BLUE" in2="SourceAlpha" result="BLUE_TEXT"/>
+        <feOffset in="RED_TEXT" dx="-15" dy="0" result="RED_TEXT_OFF"/>
+        <feOffset in="GREEN_TEXT" dx="15" dy="0"  result="GREEN_TEXT_OFF"/>
+        <feOffset in="BLUE_TEXT" dx="0" dy="0"  result="BLUE_TEXT_OFF"/>
+        <feMerge>
+                <feMergeNode in="RED_TEXT_OFF" />
+                <feMergeNode in="GREEN_TEXT_OFF"/>
+                <feMergeNode in="BLUE_TEXT_OFF"/>
+        </feMerge>
+      </filter>
     </defs>
-</svg>
+  </svg>
 
 
-<div className="agenda">
+  <div className="agenda">
     <div className="agenda-row">
       <p className="numbers red">41</p>
       <p className="agenda-text red">13.11.2026 Athenee libertaire<br/>We use cookies <span className="txt-highlight">(electronic, glitch)</span>, Minos Putreri <span className="txt-highlight">(post IDM)</span></p>
@@ -86,11 +75,10 @@ const [isHovered, setIsHovered] = useState(false);
       <p className= "numbers">30</p>
       <p className= "agenda-text">24/10/25 Fabrique pola<br/>Anne foucher <span className="txt-highlight">(violon, electroacoustic)</span>, Jany Faucon <span className="txt-highlight">(vocal experimental)</span>, Delphine Dora & Ayami Suzuki <span className="txt-highlight">(ethereal folk)</span></p>
     </div>
+  </div>
 
-    </div>
-    </div>
+</div>
     
-
     
   );
 }

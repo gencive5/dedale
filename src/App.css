@@ -120,7 +120,6 @@ a { color: inherit; text-decoration: none; }
 }
 
 
-
 .bagenda {
   color: #D93A2A;
 }
@@ -171,6 +170,7 @@ a { color: inherit; text-decoration: none; }
   bottom: 4rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
+  pointer-events: visible;
   column-gap: 0; 
   row-gap: 2rem;
   width: 100vw;
@@ -198,14 +198,6 @@ a { color: inherit; text-decoration: none; }
   .menu-link { 
     width: 100%;
    }
-}
-
-.menu-link.right {
-  margin-left: 2rem;
-}
-
-.menu-link.left {
-  margin-right: 2rem;
 }
 
 

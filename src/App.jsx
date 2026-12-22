@@ -6,7 +6,7 @@ import Rejoindre from './components/Rejoindre.jsx';
 import Agenda from './components/Agenda.jsx';
 import Galerie from './components/Galerie.jsx';
 import Buttons from './components/Buttons.jsx';
-import BackgroundLogo from './components/BackgroundLogo.jsx';
+// import BackgroundLogo from './components/BackgroundLogo.jsx';
 
 function App() {
 
@@ -26,7 +26,7 @@ function App() {
         <Route path="/galerie" element={<Galerie />} /> 
       </Routes>
 
-      <BackgroundLogo/>
+      {/* <BackgroundLogo/> */}
 
   </div>
 

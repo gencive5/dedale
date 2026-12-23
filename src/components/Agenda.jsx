@@ -4,7 +4,7 @@ function Agenda() {
 return (
 
 <div>
-  <svg>
+  {/* <svg>
     <defs>
       <filter id="outline2">
         <feFlood floodColor="#D93A2A" floodOpacity="0.9" result="RED" />
@@ -21,9 +21,11 @@ return (
                 <feMergeNode in="GREEN_TEXT_OFF"/>
                 <feMergeNode in="BLUE_TEXT_OFF"/>
         </feMerge>
+        <feTurbulence in="SourceGraphic"baseFrequency="0.01 0.02"numOctaves="1" result="NOISE"></feTurbulence>
+        
       </filter>
     </defs>
-  </svg>
+  </svg> */}
 
 
   <div className="agenda">
@@ -84,3 +86,43 @@ return (
 }
 
 export default Agenda;
+
+
+
+
+    // OG FILTER normal glitch
+    //       <filter id="outline2">
+    //         <feFlood floodColor="#D93A2A" floodOpacity="0.9" result="RED" />
+    //         <feFlood floodColor="#DA9BB6" floodOpacity="0.6" result="GREEN" />
+    //         <feFlood floodColor="#519c7e" floodOpacity="0.6" result="BLUE" />
+    //         <feComposite operator="in" in="RED" in2="SourceAlpha" result="RED_TEXT"/>
+    //         <feComposite operator="in" in="GREEN" in2="SourceAlpha" result="GREEN_TEXT"/>
+    //         <feComposite operator="in" in="BLUE" in2="SourceAlpha" result="BLUE_TEXT"/>
+    //         <feOffset in="RED_TEXT" dx="-15" dy="0" result="RED_TEXT_OFF"/>
+    //         <feOffset in="GREEN_TEXT" dx="15" dy="0"  result="GREEN_TEXT_OFF"/>
+    //         <feOffset in="BLUE_TEXT" dx="0" dy="0"  result="BLUE_TEXT_OFF"/>
+    //         <feMerge>
+    //                 <feMergeNode in="RED_TEXT_OFF" />
+    //                 <feMergeNode in="GREEN_TEXT_OFF"/>
+    //                 <feMergeNode in="BLUE_TEXT_OFF"/>
+    //         </feMerge>
+    //       </filter>
+
+//  ------
+
+    // CAPTCHA
+
+    // <feTurbulence in="SourceGraphic"baseFrequency="0.01 0.02" numOctaves="2" result="NOISE"/> 
+    // <feDisplacementMap in="SourceGraphic" in2="NOISE" scale="50" />
+
+//  ------
+
+    // CRUNCHY NOISE 
+    //  <feDisplacementMap in="SourceGraphic" in2="NOISE" scale="50" />
+
+//  ------
+
+    // iNSECT HANDWRITING
+
+    // <feTurbulence in="SourceGraphic"baseFrequency="0.02 0.02" numOctaves="9" result="NOISE"/>
+    // <feDisplacementMap in="SourceGraphic" in2="NOISE" scale="80" />

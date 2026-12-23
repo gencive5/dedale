@@ -229,10 +229,16 @@ a { color: inherit; text-decoration: none; }
   width: 90%;
   margin-left: 2rem;
   margin-right: 1rem;
+  font-size: 3rem;
+  line-height: 1.5rem;
 }
 
 @media screen and (max-width: 769px) {
-  .agenda-row { grid-template-columns: 10% 70%; }
+  .agenda-row { 
+    grid-template-columns: 10% 70%;
+    font-size: 1.2rem;
+    line-height: 0.6rem;
+   }
 }
 
 .agenda-row:hover { filter: url(#outline2); }
@@ -242,8 +248,17 @@ a { color: inherit; text-decoration: none; }
   display: flex;
   align-items: flex-start;  
   justify-items: center;
-  font-size: 1rem;
+  font-size: 3rem;
+  line-height: 1.5rem;
 }
+
+@media screen and (max-width: 769px) {
+  .numbers { 
+    font-size: 1.2rem;
+    line-height: 0.6rem;
+   }
+}
+
 
 /* .agenda-text{
   position: relative;
@@ -258,7 +273,7 @@ a { color: inherit; text-decoration: none; }
 /* BACKGROUND */
 
 .background {
-  position: fixed;
+  position: sticky;
   top: 8rem;
   width: 100%;
   height: auto;

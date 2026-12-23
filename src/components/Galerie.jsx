@@ -9,7 +9,7 @@ const isHomePage = location.pathname === '/';
 
   return (
     <>
-     <p className="slide-commercial">img</p>
+     <p className= "infos-text">img</p>
     </>
   );
 }

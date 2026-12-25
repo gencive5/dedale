@@ -32,6 +32,24 @@ export default defineConfig({
     include: ['react', 'react-dom'], // Ensure these are optimized
   },
   plugins: [
-    react(), svgr()],
+    react(),
+    svgr({
+      svgrOptions: {
+        plugins: ['@svgr/plugin-svgo', '@svgr/plugin-jsx'],
+        svgoConfig: {
+          plugins: [
+            {
+              name:'prefixIds',
+              params: { prefix: true, delim: '_',}
+            },
+            {
+              name: 'inlineStyles',
+              params: { onlyMatchedOnce: false},
+            },
+            'convertStyleToAttrs',
+          ]
+        }
+      }
+    })],
 })
 

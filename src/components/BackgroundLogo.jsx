@@ -10,12 +10,12 @@ function BackgroundLogo() {
     return (
         <div className="background">
             <div className="background-column">
-                <AltLogo1/>
-                <AltLogo2/>
-                <AltLogo3/>
-                <AltLogo4/>
-                <AltLogo5/>
-                <AltLogo6/>
+                <AltLogo1 className="bg-logo"/>
+                <AltLogo2 className="bg-logo"/>
+                <AltLogo3 className="bg-logo"/>
+                <AltLogo4 className="bg-logo"/>
+                <AltLogo5 className="bg-logo"/>
+                <AltLogo6 className="bg-logo"/>
             </div>
         </div>
     );

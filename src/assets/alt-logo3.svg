@@ -5,7 +5,7 @@
       .cls-1 {
         fill: none;
         fill-rule: evenodd;
-        stroke: #231f20;
+        stroke: currentColor;
         stroke-miterlimit: 10;
       }
     </style>

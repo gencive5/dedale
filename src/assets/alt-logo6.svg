@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 272.75 103.34">
+<svg id="Logo_6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 272.75 103.34">
   <defs>
     <style>
       .cls-1 {
         fill: none;
         fill-rule: evenodd;
-        stroke: #231f20;
+        stroke: currentColor;
         stroke-miterlimit: 10;
         stroke-width: .75px;
       }

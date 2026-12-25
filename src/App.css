@@ -306,3 +306,7 @@ a { color: inherit; text-decoration: none; }
   height: auto;
 }
 
+.bg-logo {
+  color: #DA9BB6;
+}
+
